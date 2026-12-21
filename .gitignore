@@ -1,0 +1,23 @@
+# Sanal ortam
+.venv/
+venv/
+
+# Python önbelleği
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS ve editör dosyaları
+.DS_Store
+.vscode/
+.idea/
+
+# Yerel gizli ayarlar ve günlükler
+.env
+.streamlit/secrets.toml
+*.log
+
+# Spark'ın yerelde ürettiği geçici dosyalar
+spark-warehouse/
+metastore_db/
+derby.log
