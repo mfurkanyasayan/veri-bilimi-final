@@ -1,0 +1,5 @@
+# XGBoost ve LightGBM zorunlu değildir. macOS'ta önce OpenMP kurulmalıdır:
+#   brew install libomp
+# Kurulduktan sonra 'python -m src' bu modelleri karşılaştırmaya kendiliğinden ekler.
+xgboost==3.4.1
+lightgbm==4.7.0

@@ -1,0 +1,220 @@
+{
+  "egitim_tarihi": "2026-12-20",
+  "ortam": {
+    "python": "3.13.0",
+    "scikit-learn": "1.10.0"
+  },
+  "satir_sayisi": {
+    "egitim": 5634,
+    "test": 1409
+  },
+  "en_iyi_model": "Lojistik Regresyon",
+  "ayar_kullanildi": true,
+  "en_iyi_parametreler": {
+    "l1_ratio": 1.0,
+    "class_weight": null,
+    "alpha": 5.736152510448681
+  },
+  "ayar_sonrasi_cv_roc_auc": 0.8495590050864198,
+  "esik": 0.344,
+  "capraz_dogrulama": {
+    "Lojistik Regresyon": {
+      "ROC-AUC": 0.849112,
+      "F1": 0.597419,
+      "Precision": 0.669823,
+      "Recall": 0.539799,
+      "Accuracy": 0.807244,
+      "ROC-AUC std": 0.012714
+    },
+    "Gradient Boosting": {
+      "ROC-AUC": 0.844865,
+      "F1": 0.56889,
+      "Precision": 0.661432,
+      "Recall": 0.500334,
+      "Accuracy": 0.798902,
+      "ROC-AUC std": 0.013158
+    },
+    "Random Forest": {
+      "ROC-AUC": 0.842873,
+      "F1": 0.565453,
+      "Precision": 0.665939,
+      "Recall": 0.491639,
+      "Accuracy": 0.799435,
+      "ROC-AUC std": 0.011095
+    },
+    "Hist Gradient Boosting": {
+      "ROC-AUC": 0.840254,
+      "F1": 0.579514,
+      "Precision": 0.65425,
+      "Recall": 0.52107,
+      "Accuracy": 0.799435,
+      "ROC-AUC std": 0.009822
+    },
+    "KNN": {
+      "ROC-AUC": 0.836287,
+      "F1": 0.590445,
+      "Precision": 0.63175,
+      "Recall": 0.554515,
+      "Accuracy": 0.795884,
+      "ROC-AUC std": 0.009778
+    }
+  },
+  "test": {
+    "Lojistik Regresyon": {
+      "ROC-AUC": 0.847162,
+      "F1": 0.58806,
+      "Precision": 0.665541,
+      "Recall": 0.526738,
+      "Accuracy": 0.804116
+    },
+    "Random Forest": {
+      "ROC-AUC": 0.844726,
+      "F1": 0.582583,
+      "Precision": 0.664384,
+      "Recall": 0.518717,
+      "Accuracy": 0.802697
+    },
+    "Hist Gradient Boosting": {
+      "ROC-AUC": 0.843562,
+      "F1": 0.576981,
+      "Precision": 0.654237,
+      "Recall": 0.516043,
+      "Accuracy": 0.799148
+    },
+    "Gradient Boosting": {
+      "ROC-AUC": 0.842064,
+      "F1": 0.578387,
+      "Precision": 0.671378,
+      "Recall": 0.508021,
+      "Accuracy": 0.803407
+    },
+    "KNN": {
+      "ROC-AUC": 0.835685,
+      "F1": 0.59944,
+      "Precision": 0.629412,
+      "Recall": 0.572193,
+      "Accuracy": 0.797019
+    }
+  },
+  "final_test_esik_050": {
+    "ROC-AUC": 0.847741,
+    "F1": 0.58806,
+    "Precision": 0.665541,
+    "Recall": 0.526738,
+    "Accuracy": 0.804116
+  },
+  "final_test": {
+    "ROC-AUC": 0.847741,
+    "F1": 0.63466,
+    "Precision": 0.564583,
+    "Recall": 0.724599,
+    "Accuracy": 0.778566
+  },
+  "karmasiklik_matrisi": {
+    "TN": 826,
+    "FP": 209,
+    "FN": 103,
+    "TP": 271
+  },
+  "ozellik_onemi": [
+    {
+      "Özellik": "Abonelik süresi (ay)",
+      "Önem": 0.180327,
+      "Std": 0.004818
+    },
+    {
+      "Özellik": "Sözleşme türü",
+      "Önem": 0.046848,
+      "Std": 0.005048
+    },
+    {
+      "Özellik": "İnternet hizmeti",
+      "Önem": 0.042281,
+      "Std": 0.007044
+    },
+    {
+      "Özellik": "Toplam ücret ($)",
+      "Önem": 0.037327,
+      "Std": 0.005005
+    },
+    {
+      "Özellik": "Telefon hizmeti",
+      "Önem": 0.003735,
+      "Std": 0.001449
+    },
+    {
+      "Özellik": "Ödeme yöntemi",
+      "Önem": 0.002899,
+      "Std": 0.001437
+    },
+    {
+      "Özellik": "Kâğıtsız fatura",
+      "Önem": 0.002453,
+      "Std": 0.001471
+    },
+    {
+      "Özellik": "Çevrimiçi güvenlik",
+      "Önem": 0.002417,
+      "Std": 0.001113
+    },
+    {
+      "Özellik": "Teknik destek",
+      "Önem": 0.001947,
+      "Std": 0.001275
+    },
+    {
+      "Özellik": "Birden fazla hat",
+      "Önem": 0.001554,
+      "Std": 0.000995
+    },
+    {
+      "Özellik": "65 yaş üstü",
+      "Önem": 0.001099,
+      "Std": 0.000327
+    },
+    {
+      "Özellik": "Film yayını",
+      "Önem": 0.000618,
+      "Std": 0.000955
+    },
+    {
+      "Özellik": "Çevrimiçi yedekleme",
+      "Önem": 0.00059,
+      "Std": 0.000303
+    },
+    {
+      "Özellik": "TV yayını",
+      "Önem": 0.000436,
+      "Std": 0.001101
+    },
+    {
+      "Özellik": "Aylık ücret ($)",
+      "Önem": 0.000249,
+      "Std": 0.000215
+    },
+    {
+      "Özellik": "Bakmakla yükümlü olduğu kişi var",
+      "Önem": 0.000155,
+      "Std": 0.000686
+    },
+    {
+      "Özellik": "Cinsiyet",
+      "Önem": 0.0,
+      "Std": 0.0
+    },
+    {
+      "Özellik": "Eşi/partneri var",
+      "Önem": 0.0,
+      "Std": 0.0
+    },
+    {
+      "Özellik": "Cihaz koruması",
+      "Önem": 0.0,
+      "Std": 0.0
+    }
+  ],
+  "yuklenemeyen_kutuphaneler": {
+    "XGBoost": "OpenMP (libomp) bulunamadı. Çözüm: brew install libomp",
+    "LightGBM": "OpenMP (libomp) bulunamadı. Çözüm: brew install libomp"
+  }
+}
